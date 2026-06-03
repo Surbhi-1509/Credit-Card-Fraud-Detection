@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Install dependencies
@@ -23,7 +23,7 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 credit_card_fraud_detection/
@@ -57,7 +57,7 @@ credit_card_fraud_detection/
 
 ---
 
-## 🤖 Models
+## Models
 
 | Model | Description |
 |-------|-------------|
@@ -68,7 +68,7 @@ credit_card_fraud_detection/
 
 ---
 
-## 📊 MLflow Tracking
+## MLflow Tracking
 
 Each model run logs:
 - **Parameters**: n_estimators, max_depth, learning_rate, dropout, etc.
@@ -77,7 +77,7 @@ Each model run logs:
 
 ---
 
-## 🔧 Feature Engineering
+## Feature Engineering
 
 - `Hour` — transaction hour extracted from Time
 - `IsNight` — binary flag for late-night transactions
@@ -87,7 +87,7 @@ Each model run logs:
 
 ---
 
-## 📈 Streamlit Dashboard Pages
+## Streamlit Dashboard Pages
 
 1. **Overview** — dataset stats, pipeline architecture, tech stack
 2. **Model Comparison** — metrics table, bar charts, ROC/PR/confusion matrix plots
@@ -96,7 +96,7 @@ Each model run logs:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Surbhi Keshari** — AI/ML undergraduate, Sharda University  
-[GitHub](https://github.com/Gracysapra/Credit-Card-Fruad-Detection-Model)
+[GitHub]([GitHub](https://github.com/Surbhi-1509/Credit-Card-Fraud-Detection))
