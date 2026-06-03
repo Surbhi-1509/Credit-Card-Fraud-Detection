@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/hp/Downloads/credit_card_fraud_detection/credit_card_fraud_detection/mlruns/1/models/m-0a2f3fd8bf79493c89a50ff2e5bebdf9/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.11.9
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.21.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.13.0
+model_id: m-0a2f3fd8bf79493c89a50ff2e5bebdf9
+model_size_bytes: 235365
+model_uuid: m-0a2f3fd8bf79493c89a50ff2e5bebdf9
+prompts: null
+run_id: c5aeffbf328f4f35a28d9f7697b019ac
+utc_time_created: '2026-06-03 04:44:53.928707'

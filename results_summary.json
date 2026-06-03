@@ -1,0 +1,30 @@
+{
+  "RandomForest": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "avg_precision": 1.0
+  },
+  "GradientBoosting": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "avg_precision": 1.0
+  },
+  "XGBoost": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "avg_precision": 0.9999999999999998
+  },
+  "NeuralNetwork": {
+    "precision": 0.9523809523809523,
+    "recall": 1.0,
+    "f1_score": 0.975609756097561,
+    "roc_auc": 1.0,
+    "avg_precision": 1.0
+  }
+}
